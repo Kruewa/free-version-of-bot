@@ -1,0 +1,37 @@
+# Environment
+.env
+cookies.txt
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# Data files (auto-generated)
+*.json
+!requirements.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Logs
+logs/
+
+# Build
+dist/
+build/
+*.exe
+*.pyd
+dashboard_exe/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

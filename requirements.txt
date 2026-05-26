@@ -1,0 +1,11 @@
+discord.py[voice]
+python-dotenv
+gTTS
+aiohttp
+yt-dlp
+pydantic
+pydantic-settings
+PyQt6
+matplotlib
+deep-translator
+pytest
